@@ -1,0 +1,11 @@
+body { background-color:#eef4f1; font-family:Arial,sans-serif; }
+.navbar { background-color:#065f46; }
+.hero { background:linear-gradient(135deg,#0f172a,#065f46); }
+.card { border:none; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,.08); }
+.btn-success { background-color:#059669; border:none; }
+.btn-success:hover { background-color:#065f46; }
+.complaint-box { background-color:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:15px; }
+.report-item { background-color:#f8fafc; border-left:4px solid #059669; border-radius:8px; padding:10px 12px; margin-bottom:10px; }
+footer { background-color:#0f172a; }
+#topBtn{position:fixed;bottom:20px;right:20px;border-radius:50px;box-shadow:0 4px 15px rgba(0,0,0,.2);}
+.footer-link{color:rgba(255,255,255,.6);text-decoration:none;font-size:.9rem;}.footer-link:hover{color:#34d399;}
